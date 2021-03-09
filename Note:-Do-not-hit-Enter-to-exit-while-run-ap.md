@@ -1,0 +1,1 @@
+Lúc đầu mình ngĩ chạy tạo từng cái 1 chạy được Enter để thoát cái tạo Host API xong chạy app nó cứ báo lỗi connect- sau mới biết là phải chạy song song
